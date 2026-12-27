@@ -1,0 +1,126 @@
+{
+  "num_runs_per_case": 50,
+  "phase_span_s": 58.8,
+  "cases": {
+    "SS3_BASE": {
+      "runs": 50,
+      "trap_rate_pct": 100.0,
+      "wire_2_3_pct": 74.0,
+      "bolters": 0,
+      "ramp_strikes": 0,
+      "hard_landings": 0,
+      "wave_offs": 0,
+      "wire_histogram": {
+        "1": 13,
+        "2": 32,
+        "3": 5,
+        "4": 0
+      },
+      "min_ramp_clearance_m": 2.26,
+      "mean_ramp_clearance_m": 3.51,
+      "td_std_m": 6.88,
+      "td_mean_s_m": 54.98,
+      "p95_rel_sink_ms": 4.15
+    },
+    "SS3_COMP": {
+      "runs": 50,
+      "trap_rate_pct": 100.0,
+      "wire_2_3_pct": 100.0,
+      "bolters": 0,
+      "ramp_strikes": 0,
+      "hard_landings": 0,
+      "wave_offs": 0,
+      "wire_histogram": {
+        "1": 0,
+        "2": 50,
+        "3": 0,
+        "4": 0
+      },
+      "min_ramp_clearance_m": 3.27,
+      "mean_ramp_clearance_m": 3.85,
+      "td_std_m": 0.67,
+      "td_mean_s_m": 58.06,
+      "p95_rel_sink_ms": 3.86
+    },
+    "SS4_BASE": {
+      "runs": 50,
+      "trap_rate_pct": 100.0,
+      "wire_2_3_pct": 64.0,
+      "bolters": 0,
+      "ramp_strikes": 0,
+      "hard_landings": 0,
+      "wave_offs": 0,
+      "wire_histogram": {
+        "1": 17,
+        "2": 27,
+        "3": 5,
+        "4": 1
+      },
+      "min_ramp_clearance_m": 1.08,
+      "mean_ramp_clearance_m": 3.48,
+      "td_std_m": 10.3,
+      "td_mean_s_m": 53.89,
+      "p95_rel_sink_ms": 4.31
+    },
+    "SS4_COMP": {
+      "runs": 50,
+      "trap_rate_pct": 100.0,
+      "wire_2_3_pct": 100.0,
+      "bolters": 0,
+      "ramp_strikes": 0,
+      "hard_landings": 0,
+      "wave_offs": 0,
+      "wire_histogram": {
+        "1": 0,
+        "2": 50,
+        "3": 0,
+        "4": 0
+      },
+      "min_ramp_clearance_m": 2.7,
+      "mean_ramp_clearance_m": 3.84,
+      "td_std_m": 1.26,
+      "td_mean_s_m": 57.9,
+      "p95_rel_sink_ms": 3.86
+    },
+    "SS5_BASE": {
+      "runs": 50,
+      "trap_rate_pct": 100.0,
+      "wire_2_3_pct": 56.0,
+      "bolters": 0,
+      "ramp_strikes": 0,
+      "hard_landings": 0,
+      "wave_offs": 0,
+      "wire_histogram": {
+        "1": 22,
+        "2": 19,
+        "3": 9,
+        "4": 0
+      },
+      "min_ramp_clearance_m": 0.78,
+      "mean_ramp_clearance_m": 3.42,
+      "td_std_m": 12.05,
+      "td_mean_s_m": 52.26,
+      "p95_rel_sink_ms": 4.38
+    },
+    "SS5_COMP": {
+      "runs": 50,
+      "trap_rate_pct": 100.0,
+      "wire_2_3_pct": 100.0,
+      "bolters": 0,
+      "ramp_strikes": 0,
+      "hard_landings": 0,
+      "wave_offs": 0,
+      "wire_histogram": {
+        "1": 0,
+        "2": 48,
+        "3": 2,
+        "4": 0
+      },
+      "min_ramp_clearance_m": 2.2,
+      "mean_ramp_clearance_m": 3.81,
+      "td_std_m": 2.82,
+      "td_mean_s_m": 58.58,
+      "p95_rel_sink_ms": 4.51
+    }
+  }
+}
