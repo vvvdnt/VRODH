@@ -6,7 +6,11 @@
 VRODH models naval fighter carrier approaches onto an INS Vikrant-class pitching angled flight deck using real 6-DOF aerodynamic flight dynamics (**JSBSim**), multi-harmonic Sea State 3–5 deck kinematics, a 60 Hz **FastAPI + WebSocket** simulation core, a monochrome perspective-projected **Fighter HUD / IFLOLS ("Meatball")** in **React + HTML5 Canvas**, and an automated 5-phase **Landing Signal Officer (LSO)** grading engine.
 
 ![VRODH Cockpit HUD](docs/hud_ss5_comp.png)
-https://github.com/user-attachments/assets/4c16f6ee-8155-4dbf-b574-c9095867affb
+
+
+https://github.com/user-attachments/assets/5cd9c261-9d28-46a2-a421-9e5943db190d
+
+
 
 
 ---
